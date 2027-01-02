@@ -2,7 +2,7 @@
 
 一块 **4.2 英寸黑白红电子价签**，校时后可以断开蓝牙，每天自动翻页。想换张照片时，用兼容的蓝牙客户端传一张图，整块屏幕就成了相框。
 
-**[第一次复刻](code/replicate.md)　·　[固件源码](code/board2/ble/)　·　[实测接线](code/board2/README.md#实测配置)　·　[打印 STL](enclosure/rear-typec-v2/STL/)　·　[改模 STEP](enclosure/rear-typec-v2/STEP/)　·　[整机外壳装配](enclosure/rear-typec-v2/Assembly/HM42-assembled.step)**
+**[第一次复刻](code/replicate.md)　·　[固件源码](code/board2/ble/)　·　[实测接线](code/board2/README.md#实测配置)　·　[拓竹 A1 工程](enclosure/rear-typec-v2/Bambu-A1/)　·　[打印 STL](enclosure/rear-typec-v2/STL/)　·　[改模 STEP](enclosure/rear-typec-v2/STEP/)　·　[整机外壳装配](enclosure/rear-typec-v2/Assembly/HM42-assembled.step)**
 
 ![HM42 三维演示，月历切换为黑白红相框，再展开外壳、屏幕与主控板](code/media/hm42.gif)
 
@@ -16,6 +16,8 @@ HM42 turns a 4.2-inch electronic shelf label into a Bluetooth LE e-paper calenda
 
 充电口按参考模块设计，尚未实物试装。建议先用 [22 mm 宽的试装件](enclosure/rear-typec-v2/Test/04-port-test.stl) 检查母座高度和插头能否插到底，再按 [外壳清单](enclosure/) 打印三件成品。
 
+**拓竹 A1**　[试装件 3MF](enclosure/rear-typec-v2/Bambu-A1/01-HM42-V2-TypeC-test.3mf?raw=true) 预计用料 1.88 g。[外壳三件套 3MF](enclosure/rear-typec-v2/Bambu-A1/02-HM42-V2-A1-3pcs.3mf?raw=true) 已排在同一盘，预计 1 小时 35 分、39.23 g。两份工程均使用 0.4 mm 喷嘴和 PETG Basic。请核对自己的设备与耗材后重新切片。
+
 ## 先从哪里开始
 
 | 你手上有 | 建议先做 | 对应文件 |
@@ -25,7 +27,7 @@ HM42 turns a 4.2-inch electronic shelf label into a Bluetooth LE e-paper calenda
 | 已经运行 HM42 固件的设备 | 用带蓝牙的电脑下载校时网页，打开后选择同名设备 | [网页校时步骤](code/replicate.md#2-已有设备体验网页蓝牙校时) |
 | 开发环境 | 构建固件或按 FF00 服务协议连接自己的客户端 | [构建与验证](#构建与验证) · [BLE 数据格式](code/board2/ble/README.md#ble-数据格式) |
 
-**公开范围**　[代码](code/)包含固件源码、驱动、蓝牙协议和网页校时工具。[外壳](enclosure/)包含三件成品及充电口试装件的 STL 和 STEP、外壳装配 STEP 和尺寸图。主板原理图、PCB 工程和配套小程序源码未包含在本仓库。网页只做校时，传照片和编辑日程需要兼容客户端。
+**公开范围**　[代码](code/)包含固件源码、驱动、蓝牙协议和网页校时工具。[外壳](enclosure/)包含 STL、STEP、FreeCAD 装配和建模脚本、尺寸图，以及拓竹 A1 工程和切片。主板原理图、PCB 工程和配套小程序源码未包含在本仓库。网页只做校时，传照片和编辑日程需要兼容客户端。
 
 ## 日历和相框
 

@@ -2,6 +2,8 @@
 
 打印成品只需 **01、02、03 各一件**。04 是可选的充电口试装件。需要改孔位或调整尺寸时，请选 STEP。
 
+拓竹 A1 用户可下载 [充电口试装件工程](rear-typec-v2/Bambu-A1/01-HM42-V2-TypeC-test.3mf?raw=true) 或 [已排版的三件套工程](rear-typec-v2/Bambu-A1/02-HM42-V2-A1-3pcs.3mf?raw=true)。[A1 打印说明](rear-typec-v2/Bambu-A1/)列出了切片参数、用料和时间。文件名前两位表示试装和整套的打印顺序，下面的编号则对应单个零件。
+
 | 零件 | 打印 | 改模 | 外形尺寸 X × Y × Z（mm） |
 | --- | --- | --- | --- |
 | 01 前框与主壳 | [STL](rear-typec-v2/STL/01-front-frame.stl) | [STEP](rear-typec-v2/STEP/01-front-frame.step) | 97.70 × 83.35 × 34.11 |
@@ -10,6 +12,8 @@
 | 04 充电口试装件 | [STL](rear-typec-v2/Test/04-port-test.stl) | [STEP](rear-typec-v2/Test/04-port-test.step) | 22.00 × 30.38 × 11.00 |
 
 **[三件装配 STEP](rear-typec-v2/Assembly/HM42-assembled.step)　·　[打印朝向与尺寸说明](rear-typec-v2/)　·　[返回项目首页](../README.md)**
+
+[FreeCAD 装配](rear-typec-v2/Assembly/HM42-assembled.FCStd)　·　[建模脚本](rear-typec-v2/Source/)　·　[尺寸图 SVG](rear-typec-v2/Source/HM42-dimensions.svg)
 
 ![HM42 后盖外侧孔位与 TP4056 充电口装配剖面](rear-typec-v2/HM42-dimensions.png)
 

@@ -8,6 +8,11 @@
 /E-link420-Front-LISHI+-+09_stls/
 *.zip
 
+# Local CAD rebuilds and slicer reports
+/enclosure/rear-typec-v2/Source/generated/
+/enclosure/**/*.FCBak
+/result.json
+
 # Local device data and J-Link sessions
 /code/board2/stock_board2/
 /code/board2/backup_*/
